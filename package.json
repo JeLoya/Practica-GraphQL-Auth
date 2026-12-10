@@ -1,0 +1,22 @@
+{
+  "name": "graphql-auth-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "seed:admin": "node seedAdmin.js",
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@apollo/server": "^5.5.4",
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "graphql": "^16.15.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.4"
+  }
+}
